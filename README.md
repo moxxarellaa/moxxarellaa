@@ -7,8 +7,6 @@
 ㅤ    ㅤㅤㅤㅤㅤ  ㅤㅤ
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Emilys+Candy&size=26&pause=1000&color=F798EE&center=true&multiline=true&width=500&height=100&lines=1+k1nd4+f0rg3t+whY+1+h4v3+th15+L0L.;I+b4r3ly+kn0w+th4t+l4mp+guy!!;XD+h3+4lw4y5+tr135+t0+4v01d+m3+br4h!" alt="Typing SVG" /></a>
    ㅤㅤㅤㅤㅤ  ㅤㅤ     ㅤㅤㅤㅤㅤ
- <p align="center">⠀ ⠀ ⠀   ⠀ ⠀ ⠀ ㅤ
-<p align="center"> <img width="105" alt="stamp (10)" src="https://github.com/user-attachments/assets/97f4bac9-0b7d-49a5-b7d2-ca2c967bc54b" /> ⠀ ⠀   ⠀ ⠀ ⠀<img width="99" height="56" alt="stamp (11)" src="https://github.com/user-attachments/assets/547ad3e3-d832-4e35-8c7a-6e9e48ebe7f6" />  ⠀ ⠀   ⠀ ⠀ <img width="99" height="56" alt="stamp (14)" src="https://github.com/user-attachments/assets/3a8ce792-fc84-443a-9d7c-c48fe6cb0a40" />
 
 
 
